@@ -3,77 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Practice with your drum kit, check your timing and dynamics, and track your progress. DrumTrainer is a free desktop beta for Mac and Windows.">
-  <meta name="theme-color" content="#171c19">
-  <title>DrumTrainer — Make every practice count.</title>
+  <meta name="description" content="Play an exercise on your electronic kit and see exactly where your timing and dynamics need work. Free desktop beta for Mac and Windows.">
+  <meta name="theme-color" content="#161c19">
+  <meta property="og:title" content="DrumTrainer — See where your timing slips">
+  <meta property="og:description" content="Note-by-note feedback for your electronic drum kit. Free desktop beta for Mac and Windows.">
+  <meta property="og:image" content="https://kevinferry1.github.io/DrumTrainer/assets/practice-results.webp">
+  <title>DrumTrainer — See where your timing slips</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="nav wrap">
-    <a class="brand" href="./" aria-label="DrumTrainer home"><img src="icon.svg" width="32" height="32" alt="">DrumTrainer</a>
-    <nav aria-label="Main navigation"><a href="#practice">How it works</a><a href="#setup">Setup</a><a href="#download" class="nav-cta">Get the beta <span aria-hidden="true">↗</span></a></nav>
+  <header class="wrap nav">
+    <a class="brand" href="./" aria-label="DrumTrainer home"><img src="icon.svg" width="36" height="36" alt="">DrumTrainer</a>
+    <nav aria-label="Main navigation">
+      <a href="#practice">How it works</a>
+      <a href="#setup">Setup</a>
+      <a class="nav-cta" href="#download">Download</a>
+    </nav>
   </header>
+
   <main id="main">
-    <section class="hero wrap">
+    <section class="wrap hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> DESKTOP BETA · MAC + WINDOWS</p>
-        <h1>Make every<br>practice <em>count.</em></h1>
-        <p class="lede">Connect your drum kit, play an exercise, and see which hits were early, late, or missed.</p>
-        <a class="button primary" href="#download">Download the free beta <span aria-hidden="true">↓</span></a>
-        <p class="small hero-note">No account. No card. No time limit in this beta.</p>
+        <p class="eyebrow">Free desktop beta · Mac &amp; Windows</p>
+        <h1 id="hero-title">See where your timing <em>slips.</em></h1>
+        <p class="lede">Connect your electronic kit, play a groove, and see which hits landed early, late, or went missing.</p>
+        <a class="button primary" href="#download">Download the free beta</a>
+        <p class="hero-note">Works with USB MIDI. No account required.</p>
       </div>
-      <div class="practice-art" aria-label="Illustrative practice report showing expected notes, played notes, and hi-hat spacing feedback">
-        <div class="art-top"><span><span class="status-dot"></span> PRACTICE NOTES</span><span>01 / HI-HAT</span></div>
-        <div class="art-title"><h2>A little slower.<br>A little steadier.</h2><span class="tempo">60<small>BPM</small></span></div>
-        <div class="groove" aria-hidden="true">
-          <div class="beat-labels"><span>1</span><span>&amp;</span><span>2</span><span>&amp;</span><span>3</span><span>&amp;</span><span>4</span><span>&amp;</span></div>
-          <div class="note-lane target"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="note-lane played"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <figure class="app-shot hero-shot">
+        <a class="shot-link" href="assets/practice-results.webp" aria-label="View the full-size practice results screenshot">
+          <img src="assets/practice-results.webp" width="1547" height="1005" fetchpriority="high" alt="DrumTrainer results for an 80 BPM groove. The score marks a missed hi-hat hit in yellow and shows timing and dynamics below the notation.">
+        </a>
+        <figcaption><span>Practice results</span> <span>Windows beta · Example session</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="practice" id="practice" aria-labelledby="practice-title">
+      <div class="wrap">
+        <h2 id="practice-title">What to work on after each take</h2>
+        <div class="steps">
+          <article><h3>Read the score</h3><p>Find missed notes and wrong pads on the same drum notation you practiced.</p></article>
+          <article><h3>Check your timing</h3><p>See how far hits landed from the beat and whether individual drums tend to rush or drag.</p></article>
+          <article><h3>Compare your dynamics</h3><p>Check whether your accents and quieter ghost notes stand out when your kit sends MIDI velocity.</p></article>
         </div>
-        <div class="legend"><span><b class="target-key"></b>Expected</span><span><b class="played-key"></b>Played</span></div>
-        <div class="art-feedback"><span class="feedback-icon" aria-hidden="true">↗</span><p><strong>Notice the space between strokes.</strong><br>Compare the quiet hit with the next accent.</p></div>
-        <p class="art-caption">Illustration of practice feedback · not a session result</p>
       </div>
     </section>
-    <section class="intro-band" id="practice"><div class="wrap intro-inner"><p class="eyebrow">BUILT FOR DELIBERATE PRACTICE</p><p>Your metronome keeps time.<br>DrumTrainer helps you see what happens <em>between the clicks.</em></p></div></section>
-    <section class="wrap practice-section">
-      <div class="section-heading"><p class="eyebrow">PLAY. REVIEW. REPEAT.</p><h2>Review your timing<br>after each run.</h2></div>
-      <div class="steps">
-        <article><span class="step-number">01</span><h3>Work on one thing.</h3><p>Pick a built-in exercise or create a measure. Set your tempo and practice with an accented click. Windows also offers eighth-note and sixteenth-note clicks.</p></article>
-        <article><span class="step-number">02</span><h3>See what happened.</h3><p>Check each drum for early, late, missed, and extra hits. Review dynamics when your kit sends MIDI velocity.</p></article>
-        <article><span class="step-number">03</span><h3>Find the next step.</h3><p>Ask the practice coach about your saved sessions. Compare similar runs and get a suggested drill and tempo based on the evidence.</p></article>
+
+    <section class="wrap coach" aria-labelledby="coach-title">
+      <div class="coach-copy">
+        <p class="eyebrow">Practice history</p>
+        <h2 id="coach-title">Find patterns across runs.</h2>
+        <p>Ask a question like “How is my hi-hat timing at 80 BPM?” The practice coach compares similar saved runs, suggests what to try next, and links to the sessions behind its advice.</p>
+        <p>Start with a built-in exercise or write your own measure or sequence. Then repeat it at the tempo you want to work on.</p>
+      </div>
+      <figure class="app-shot coach-shot">
+        <a class="shot-link" href="assets/practice-coach.webp" aria-label="View the full-size practice coach screenshot">
+          <img src="assets/practice-coach.webp" width="1565" height="962" loading="lazy" alt="DrumTrainer practice coach comparing six hi-hat runs at 80 BPM and showing a finding and a suggested drill.">
+        </a>
+        <figcaption><span>Practice coach</span> <span>Windows beta · Example history</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="download-section" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <div class="download-heading">
+          <h2 id="download-title">Download DrumTrainer</h2>
+          <p>Free beta with no time limit.</p>
+        </div>
+        <div class="downloads">
+          <article class="download-card">
+            <h3>Mac</h3>
+            <p>macOS 15 or later · Apple silicon and Intel</p>
+            <a class="button primary" href="https://github.com/KevinFerry1/DrumTrainer/releases/download/beta-2026-10-21/DrumTrainer-Mac.zip">Download for Mac</a>
+            <p class="small">Extract the ZIP and move DrumTrainer to Applications. macOS may block this beta because it hasn’t been notarized by Apple. See the release notes for details.</p>
+          </article>
+          <article class="download-card">
+            <h3>Windows</h3>
+            <p>Windows 10 or 11 · Current Edge or Chrome</p>
+            <a class="button primary" href="https://github.com/KevinFerry1/DrumTrainer/releases/download/beta-2026-10-21/DrumTrainer-Windows.zip">Download for Windows</a>
+            <p class="small">Choose <strong>Extract All</strong>, then open <strong>Start DrumTrainer.cmd</strong> in the extracted folder. Keep using the same browser profile and local address to see your saved history.</p>
+          </article>
+        </div>
+        <div class="release-links">
+          <a href="https://github.com/KevinFerry1/DrumTrainer/releases/tag/beta-2026-10-21">Release notes and checksums</a>
+          <a href="https://github.com/KevinFerry1/DrumTrainer/issues/new/choose">Report an issue</a>
+        </div>
       </div>
     </section>
-    <section class="coach-section"><div class="wrap coach-inner">
-      <div><p class="eyebrow">LOOK BACK AT YOUR PRACTICE</p><h2>“How is my<br>Moeller hi-hat<br><em>coming along?”</em></h2></div>
-      <div class="coach-copy"><p class="large-copy">Ask about the exercise or drum part you’re working on.</p><p>The coach compares similar sessions to find repeated timing, dynamics, and missed-note problems. It also flags timing shifts that may mean you need to recalibrate.</p><p>Open the sessions behind each suggestion to see the hits yourself. Your practice history stays on your computer.</p><div class="question-examples"><span>“How was my snare today at 60 BPM?”</span><span>“Compare my last 10 runs.”</span></div><p class="small">The coach uses saved hit timing and MIDI velocity. It can’t see how you hold your sticks or move.</p></div>
-    </div></section>
-    <section class="wrap setup-section" id="setup">
-      <div class="section-heading"><p class="eyebrow">BEFORE YOUR FIRST SESSION</p><h2>Your kit.<br>Your computer.<br>A clear starting point.</h2><p class="setup-lede">Designed around an electronic drum kit connected by USB MIDI. A microphone is optional for kick detection and local recordings.</p></div>
-      <ol class="setup-list">
-        <li><span>01</span><div><h3>Connect and map your kit</h3><p>Select your MIDI input and check that each pad appears as the right drum voice. Use headphones for the click.</p></div></li>
-        <li><span>02</span><div><h3>Align your timing</h3><p>Run calibration for your input and output setup. Repeat it when changing devices. Compensation includes your playing bias and is not a laboratory latency measurement.</p></div></li>
-        <li><span>03</span><div><h3>Start slow and save a backup</h3><p>Choose a manageable tempo. Review a few runs before increasing it. Export your history regularly, especially before updates or changing computers.</p></div></li>
-      </ol>
-    </section>
-    <section class="download-section" id="download"><div class="wrap">
-      <div class="download-heading"><div><p class="eyebrow">LET’S PRACTICE</p><h2>Join the free beta.</h2></div><p>No payment or time limit in this beta.<br>Early software. Your feedback helps shape it.</p></div>
-      <div class="downloads">
-        <article class="download-card"><div class="platform"><span aria-hidden="true">⌘</span><h3>Mac</h3><span class="platform-tag">NATIVE APP</span></div><p>macOS 15 or later<br>Apple silicon + Intel · ZIP download</p><a class="button primary" href="https://github.com/KevinFerry1/DrumTrainer/releases/download/beta-2026-10-21/DrumTrainer-Mac.zip">Download for Mac <span aria-hidden="true">↓</span></a><p class="small">Extract the ZIP and move DrumTrainer to Applications. This beta is not Apple-notarized; macOS may block it. See the release notes for details.</p></article>
-        <article class="download-card"><div class="platform"><span aria-hidden="true">⊞</span><h3>Windows</h3><span class="platform-tag">PORTABLE APP</span></div><p>Windows 10 or 11 · current Edge or Chrome<br>No installer required · ZIP download</p><a class="button primary" href="https://github.com/KevinFerry1/DrumTrainer/releases/download/beta-2026-10-21/DrumTrainer-Windows.zip">Download for Windows <span aria-hidden="true">↓</span></a><p class="small">Choose Extract All, then open Start DrumTrainer.cmd. The app runs locally in an Edge or Chrome app window. Use the same browser to keep your history.</p></article>
+
+    <section class="wrap setup" id="setup" aria-labelledby="setup-title">
+      <div>
+        <p class="eyebrow">First session</p>
+        <h2 id="setup-title">Connect, calibrate, play.</h2>
       </div>
-      <div class="release-links"><a href="https://github.com/KevinFerry1/DrumTrainer/releases/tag/beta-2026-10-21">Release notes, checksums &amp; known limits ↗</a><a href="https://github.com/KevinFerry1/DrumTrainer/issues/new">Report an issue or share feedback ↗</a></div>
-    </div></section>
-    <section class="wrap faq-section"><h2>A few things to know.</h2><div class="faqs">
-      <details><summary>Is this a seven-day trial?</summary><p>No. This beta is free and has no time limit or payment requirement. Paid access may be introduced in a future version. Any future pricing and trial terms will be announced separately.</p></details>
-      <details><summary>Where does my practice data go?</summary><p>Sessions, settings, and optional recordings are stored locally. The practice coach runs on your computer without an AI account, API key, or uploading your history. Export backups yourself; the app does not provide cloud sync.</p><p>This project page has no analytics or tracking scripts. GitHub hosts the page and downloads and may process standard connection information. Feedback submitted on GitHub is public: remove personal information from any attachments.</p></details>
-      <details><summary>Can it tell me whether my Moeller motion is correct?</summary><p>It can identify patterns in hit spacing and MIDI dynamics. It cannot see your grip, rebound, tension, or movement. Use the feedback to choose what to practice and review physical technique with a teacher or video.</p></details>
-      <details><summary>What should beta testers expect?</summary><p>Timing depends on your devices, calibration, and system performance. Hardware compatibility still needs broader testing. Mac and Windows have some differences, including audio routing and recording access. Export your history before updates and check the release notes for current limits.</p></details>
-      <details><summary>Will a normal acoustic kit work?</summary><p>MIDI provides the pad-by-pad evidence used for drum grading and dynamics. The optional microphone path detects kick impacts; this beta does not transcribe a full acoustic kit from one microphone.</p></details>
-    </div></section>
+      <div class="faqs">
+        <details open><summary>What do I need to get started?</summary><p>Connect an electronic kit by USB MIDI and play each pad in Live Monitor to check its mapping. Use headphones for the click and run timing alignment before comparing scores. Recalibrate when you change devices.</p></details>
+        <details><summary>Where is my practice data stored?</summary><p>Practice history, recordings, and the practice coach stay on your computer. The beta has no cloud sync or in-app analytics.</p></details>
+        <details><summary>How do I back up my sessions?</summary><p>Open History and use <strong>Export JSON</strong> before updating, clearing browser data, or moving to another computer. Save that file somewhere separate. On Windows, use <strong>Backup with Recordings</strong> to include audio. On Mac, keep a copy of the <strong>Practice Audio</strong> folder in Application Support alongside your JSON export.</p></details>
+        <details><summary>Can I practice with an acoustic kit?</summary><p>An optional microphone can detect kick impacts and record takes. Pad-by-pad scoring and dynamics use MIDI from your kit.</p></details>
+      </div>
+    </section>
   </main>
-  <footer class="wrap footer"><a class="brand" href="./"><img src="icon.svg" width="26" height="26" alt="">DrumTrainer</a><p>Built for the next practice.</p><a href="https://github.com/KevinFerry1/DrumTrainer">Downloads &amp; feedback on GitHub ↗</a></footer>
+
+  <footer class="wrap footer">
+    <a class="brand" href="./"><img src="icon.svg" width="28" height="28" alt="">DrumTrainer</a>
+    <a href="https://github.com/KevinFerry1/DrumTrainer">Project and feedback on GitHub</a>
+  </footer>
 </body>
 </html>
